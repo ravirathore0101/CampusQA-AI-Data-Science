@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "level": "easy",
+    "question": "What is the total number of credits for the common track?",
+    "gold": "166",
+    "gold_page": 5
+  },
+  {
+    "id": 2,
+    "level": "easy",
+    "question": "How many credits are assigned to Program Core Courses?",
+    "gold": "88",
+    "gold_page": 5
+  },
+  {
+    "id": 3,
+    "level": "easy",
+    "question": "What is the weight of the End Semester Examination?",
+    "gold": "40 marks",
+    "gold_page": 5
+  },
+  {
+    "id": 4,
+    "level": "easy",
+    "question": "Which course code identifies Data Science and Machine Learning?",
+    "gold": "DOAI250022",
+    "gold_page": 7
+  },
+  {
+    "id": 5,
+    "level": "easy",
+    "question": "In which semester is Artificial Intelligence with Python listed?",
+    "gold": "Semester 3",
+    "gold_page": 6
+  },
+  {
+    "id": 6,
+    "level": "easy",
+    "question": "How many credits does the semester 8 Project and Thesis carry?",
+    "gold": "10",
+    "gold_page": 7
+  },
+  {
+    "id": 7,
+    "level": "easy",
+    "question": "Which semester lists Natural Language Processing?",
+    "gold": "Semester 7",
+    "gold_page": 7
+  },
+  {
+    "id": 8,
+    "level": "easy",
+    "question": "What is the course code for Introduction to Generative AI (Industry)?",
+    "gold": "DOAI260003",
+    "gold_page": 8
+  },
+  {
+    "id": 9,
+    "level": "easy",
+    "question": "Which course has code DOAI250036?",
+    "gold": "Introduction to Deep Learning",
+    "gold_page": 67
+  },
+  {
+    "id": 10,
+    "level": "easy",
+    "question": "Which no-code tool is named for statistical data in the AI project modules?",
+    "gold": "Orange Data Mining",
+    "gold_page": 71
+  },
+  {
+    "id": 11,
+    "level": "hard",
+    "question": "Compare the credit allocations for Open Electives and Professional Electives.",
+    "gold": "Open Electives 12; Professional Electives 20",
+    "gold_page": 5
+  },
+  {
+    "id": 12,
+    "level": "hard",
+    "question": "What are the four assessment weightages for mid semester, end semester, practical continuous and theory continuous?",
+    "gold": "20, 40, 25, 15 respectively",
+    "gold_page": 5
+  },
+  {
+    "id": 13,
+    "level": "hard",
+    "question": "Which semester has both Computer Vision and Introduction to Deep Learning, and how many credits does each carry?",
+    "gold": "Semester 7; 4 credits each",
+    "gold_page": 7
+  },
+  {
+    "id": 14,
+    "level": "hard",
+    "question": "What L T P pattern and credits are listed for Artificial Intelligence with Python?",
+    "gold": "2 0 4; 4 credits",
+    "gold_page": 6
+  },
+  {
+    "id": 15,
+    "level": "hard",
+    "question": "Which two feature scaling tools and two imbalance methods are listed in the Data Science and Machine Learning preprocessing module?",
+    "gold": "StandardScaler and MinMaxScaler; SMOTE and ADASYN",
+    "gold_page": 46
+  },
+  {
+    "id": 16,
+    "level": "hard",
+    "question": "Which three validation techniques appear in the Data Science and Machine Learning statistics module?",
+    "gold": "K-Fold, Stratified K-Fold, LOOCV",
+    "gold_page": 46
+  },
+  {
+    "id": 17,
+    "level": "hard",
+    "question": "Which three explainable AI tools are named in Applied Ethics for AI course outcome five?",
+    "gold": "SHAP, LIME, Tree Interpreter",
+    "gold_page": 69
+  },
+  {
+    "id": 18,
+    "level": "hard",
+    "question": "Which two no-code tools are paired with NLP and computer vision projects in Introduction to Artificial Intelligence?",
+    "gold": "Chatfuel for NLP; Roboflow for computer vision",
+    "gold_page": 71
+  },
+  {
+    "id": 19,
+    "level": "hard",
+    "question": "Which four types of generative models are listed in the first module of Introduction to Generative AI?",
+    "gold": "GANs, VAEs, Diffusion Models, LLMs",
+    "gold_page": 73
+  },
+  {
+    "id": 20,
+    "level": "hard",
+    "question": "Which supervised models and clustering method are named in module three of Introduction to Machine Learning?",
+    "gold": "Linear Regression, Logistic Regression, SVM, Decision Tree; K-Means",
+    "gold_page": 75
+  },
+  {
+    "id": 21,
+    "level": "absent",
+    "question": "What is the tuition fee in rupees for this B.Tech programme in 2026?",
+    "gold": "NOT FOUND",
+    "gold_page": null
+  },
+  {
+    "id": 22,
+    "level": "absent",
+    "question": "What is the hostel room allocation deadline for the Ropar campus?",
+    "gold": "NOT FOUND",
+    "gold_page": null
+  },
+  {
+    "id": 23,
+    "level": "absent",
+    "question": "Who is the current admissions office head for this programme?",
+    "gold": "NOT FOUND",
+    "gold_page": null
+  },
+  {
+    "id": 24,
+    "level": "absent",
+    "question": "What was the median graduate salary for the 2025 graduating cohort?",
+    "gold": "NOT FOUND",
+    "gold_page": null
+  },
+  {
+    "id": 25,
+    "level": "absent",
+    "question": "What is the Wi-Fi password for the Patna campus library?",
+    "gold": "NOT FOUND",
+    "gold_page": null
+  }
+]

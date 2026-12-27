@@ -1,0 +1,5 @@
+model.gguf
+*.part
+runtime/
+server.log
+__pycache__/

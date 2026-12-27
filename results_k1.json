@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "level": "easy",
+    "question": "What is the total number of credits for the common track?",
+    "gold": "166",
+    "gold_page": 5,
+    "answer": "166",
+    "pages": [
+      5
+    ],
+    "passages": [
+      [
+        5,
+        "NIELIT Deemed to be University CATEGORY WISE CREDIT DISTRIBUTION Category Category Code Credits Open Elective Courses OE 12 Ability Enhancement Courses AE 8 Skill / Employment Enhancement Courses (Project/Internship/Seminar/Dissertation/Research) EE 31 Program Core Courses PC 88 Audit Courses (without grade or credit) AU 0 Value Added Courses VA 7 Professional Elective Courses PE 20 Total Credits (Common track) 166 EVALUATION AND ASSESSMENT 1. Performance of a student in a semester shall be evaluated through continuous Class assessment, Tutorial/Lab assessment, Mid-Semester Examination (MSE) and End-Semester Examination (ESE). Both the MSE and ESE shall be the University examination and will be conducted as notified by the Controller of Examinations (CoE) of the University. 2. The continuous assessment shall be based on assignments, tutorials, paper presentation / quizzes/ viva-voce / flipped classes, lab work / projects / fieldwork and attendance, etc. 3. The MSE/ESE shall be comprising of written papers. 4. The overall assessment of the students will be done as per the following scheme: S. No. Assessment Type Marks Weightage 1. Mid Semester Examination 20 2. End Semester Examinat"
+      ]
+    ],
+    "seconds": 1.684
+  },
+  {
+    "id": 2,
+    "level": "easy",
+    "question": "How many credits are assigned to Program Core Courses?",
+    "gold": "88",
+    "gold_page": 5,
+    "answer": "PC 88",
+    "pages": [
+      5
+    ],
+    "passages": [
+      [
+        5,
+        "NIELIT Deemed to be University CATEGORY WISE CREDIT DISTRIBUTION Category Category Code Credits Open Elective Courses OE 12 Ability Enhancement Courses AE 8 Skill / Employment Enhancement Courses (Project/Internship/Seminar/Dissertation/Research) EE 31 Program Core Courses PC 88 Audit Courses (without grade or credit) AU 0 Value Added Courses VA 7 Professional Elective Courses PE 20 Total Credits (Common track) 166 EVALUATION AND ASSESSMENT 1. Performance of a student in a semester shall be evaluated through continuous Class assessment, Tutorial/Lab assessment, Mid-Semester Examination (MSE) and End-Semester Examination (ESE). Both the MSE and ESE shall be the University examination and will be conducted as notified by the Controller of Examinations (CoE) of the University. 2. The continuous assessment shall be based on assignments, tutorials, paper presentation / quizzes/ viva-voce / flipped classes, lab work / projects / fieldwork and attendance, etc. 3. The MSE/ESE shall be comprising of written papers. 4. The overall assessment of the students will be done as per the following scheme: S. No. Assessment Type Marks Weightage 1. Mid Semester Examination 20 2. End Semester Examinat"
+      ]
+    ],
+    "seconds": 0.176
+  },
+  {
+    "id": 3,
+    "level": "easy",
+    "question": "What is the weight of the End Semester Examination?",
+    "gold": "40 marks",
+    "gold_page": 5,
+    "answer": "20%",
+    "pages": [
+      5
+    ],
+    "passages": [
+      [
+        5,
+        "NIELIT Deemed to be University CATEGORY WISE CREDIT DISTRIBUTION Category Category Code Credits Open Elective Courses OE 12 Ability Enhancement Courses AE 8 Skill / Employment Enhancement Courses (Project/Internship/Seminar/Dissertation/Research) EE 31 Program Core Courses PC 88 Audit Courses (without grade or credit) AU 0 Value Added Courses VA 7 Professional Elective Courses PE 20 Total Credits (Common track) 166 EVALUATION AND ASSESSMENT 1. Performance of a student in a semester shall be evaluated through continuous Class assessment, Tutorial/Lab assessment, Mid-Semester Examination (MSE) and End-Semester Examination (ESE). Both the MSE and ESE shall be the University examination and will be conducted as notified by the Controller of Examinations (CoE) of the University. 2. The continuous assessment shall be based on assignments, tutorials, paper presentation / quizzes/ viva-voce / flipped classes, lab work / projects / fieldwork and attendance, etc. 3. The MSE/ESE shall be comprising of written papers. 4. The overall assessment of the students will be done as per the following scheme: S. No. Assessment Type Marks Weightage 1. Mid Semester Examination 20 2. End Semester Examinat"
+      ]
+    ],
+    "seconds": 0.158
+  },
+  {
+    "id": 4,
+    "level": "easy",
+    "question": "Which course code identifies Data Science and Machine Learning?",
+    "gold": "DOAI250022",
+    "gold_page": 7,
+    "answer": "Data Science and Machine Learning",
+    "pages": [
+      46
+    ],
+    "passages": [
+      [
+        46,
+        "NIELIT Deemed to be University Course Code Course Name L T P Cr DOAI250022 Data Science and Machine Learning 3 0 2 4 Course Outcomes: CO1: Understand the theoretical and practical fundamentals of data science, machine learning, and handling large-scale data. CO2: Analyze and apply various machine learning algorithms including advanced supervised, unsupervised, and deep learning methods. CO3: Utilize Python libraries such as pandas, scikit-learn, matplotlib, seaborn, TensorFlow, and PyTorch for model building and analysis. CO4: Perform robust exploratory data analysis (EDA), feature engineering, and statistical testing for complex datasets. CO5: Evaluate machine learning models using rigorous statistical metrics and advanced validation strategies including cross-validation, ROC, AUC, and model explainability tools. CO6: Design and implement end-to-end data science solutions for real-world, domain-specific problems, with considerations of fairness, interpretability, and deployment strategies. Module 1: Introduction to Data Science, Python, and Mathematical Foundations Definition, Applications, Lifecycle, and Tools for Data Science, Introduction to Python Ecosystem (pandas, NumPy, Mat"
+      ]
+    ],
+    "seconds": 1.238
+  },
+  {
+    "id": 5,
+    "level": "easy",
+    "question": "In which semester is Artificial Intelligence with Python listed?",
+    "gold": "Semester 3",
+    "gold_page": 6,
+    "answer": "SEMESTER 4",
+    "pages": [
+      6
+    ],
+    "passages": [
+      [
+        6,
+        "on and Architecture 3 0 2 4 PC-BTSAIM-304 DOAI250029 Artificial Intelligence with Python 2 0 4 4 AE-BTSAIM-305 DASH250026 Design Thinking 1 0 2 2 PE-BTSAIM-306 Elective Program Elective 4 AU-BTSAIM-307 Elective Audit Elective 0 Semester 4 Semester Code Course Code Course Title L T P Cr PC-BTSAIM-401 DCSE250060 Database Management Systems 2 0 4 4 PC-BTSAIM-402 DCSE250010 Design and Analysis of Algorithms 3 0 2 4 PC-BTSAIM-403 DCSE250102 Operating Systems 3 0 2 4 VA-BTSAIM-404 DASH250052 Environmental Science 2 0 0 2 OE-BTSAIM-405 Elective Open Elective 4 EE-BTSAIM-406 EE Research and Survey Report 4 Curriculum & Syllabus of B.Tech - Computer Science and Engineering with minor - Artificial Intelligence and Machine Learning-2026-Approved | Page 6"
+      ]
+    ],
+    "seconds": 1.378
+  },
+  {
+    "id": 6,
+    "level": "easy",
+    "question": "How many credits does the semester 8 Project and Thesis carry?",
+    "gold": "10",
+    "gold_page": 7,
+    "answer": "10",
+    "pages": [
+      7
+    ],
+    "passages": [
+      [
+        7,
+        "Engineering 3 1 0 4 PC-BTSAIM-703 DCSA250020 Computer Vision 3 0 2 4 PC-BTSAIM-704 DOAI250036 Introduction to Deep Learning 3 0 2 4 PE-BTSAIM-705 Elective Program Elective 4 EE-BTSAIM-706 EE Mini Project 5 Semester 8 Semester Code Course Code Course Title L T P Cr EE-BTSAIM-801 EE Project and Thesis 10 Curriculum & Syllabus of B.Tech - Computer Science and Engineering with minor - Artificial Intelligence and Machine Learning-2026-Approved | Page 7"
+      ]
+    ],
+    "seconds": 0.842
+  },
+  {
+    "id": 7,
+    "level": "easy",
+    "question": "Which semester lists Natural Language Processing?",
+    "gold": "Semester 7",
+    "gold_page": 7,
+    "answer": "The Natural Language Processing course is listed in the 2nd semester.",
+    "pages": [
+      62
+    ],
+    "passages": [
+      [
+        62,
+        "irness. 15. Apply SHAP and LIME for NLP model interpretability, debugging, and ethical analysis. References: Intel AI for Future Workforce \u2013 Natural Language Processing Course Content, Intel Digital Readiness Program. 2. Steven Bird, Ewan Klein, and Edward Loper \u2013 Natural Language Processing with Python, O'Reilly Media. 3. Delip Rao and Brian McMahan \u2013 Natural Language Processing with PyTorch, O'Reilly Media. 4. Yoav Goldberg \u2013 Neural Network Methods for Natural Language Processing, Morgan and Claypool Publishers. 5. Jacob Devlin et al. \u2013 BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding, Google AI. 6. Practical Natural Language Processing, Sowmya Vajjala et al. O\u2019Reilly 7. \u201cAttention Is All You Need\u201d, 31st Conference on Neural Information Processing Systems (NIPS 2017), Long Beach, CA, USA. Curriculum & Syllabus of B.Tech - Computer Science and Engineering with minor - Artificial Intelligence and Machine Learning-2026-Approved | Page 62"
+      ]
+    ],
+    "seconds": 1.302
+  },
+  {
+    "id": 8,
+    "level": "easy",
+    "question": "What is the course code for Introduction to Generative AI (Industry)?",
+    "gold": "DOAI260003",
+    "gold_page": 8,
+    "answer": "AI (Industry)-Introduction to Generative AI 3",
+    "pages": [
+      73
+    ],
+    "passages": [
+      [
+        73,
+        "NIELIT Deemed to be University Course Code Course Name L T P Cr DOAI260003 AI (Industry)-Introduction to Generative AI 3 0 2 4 Course Outcomes: CO1. Define Gen AI and distinguish its role in the broader context of AI. Describe how the basic model of Gen AI works. Discuss the wider societal impact of Gen AI. CO2. Understand how NLP has evolved over time and the shift from Traditional AI to Gen AI. Understand Prompt Engineering and its impact on the output of NLP tasks. CO3. Learn the limitations of current AI generation tools for video and audio. Recognize the challenges in ethical considerations and responsibilities when using generative AI tools. CO4. Describe the stages of a generative AI project and learn to select and use appropriate AI tools for development. CO5. Understand the basic structure of neural networks, architecture of transformer models, workings of diffusion models, and the pre-training process for generative AI models. CO6. Learn to fine-tune generative AI models, understand RLHF, prototype Gen AI applications, and apply principles of responsible and ethical use of LLMs. Module 1: Introduction to Gen AI \u2013 definition and scope, role of Gen AI in the broader context"
+      ]
+    ],
+    "seconds": 1.456
+  },
+  {
+    "id": 9,
+    "level": "easy",
+    "question": "Which course has code DOAI250036?",
+    "gold": "Introduction to Deep Learning",
+    "gold_page": 67,
+    "answer": "DOAI250036",
+    "pages": [
+      7
+    ],
+    "passages": [
+      [
+        7,
+        "Engineering 3 1 0 4 PC-BTSAIM-703 DCSA250020 Computer Vision 3 0 2 4 PC-BTSAIM-704 DOAI250036 Introduction to Deep Learning 3 0 2 4 PE-BTSAIM-705 Elective Program Elective 4 EE-BTSAIM-706 EE Mini Project 5 Semester 8 Semester Code Course Code Course Title L T P Cr EE-BTSAIM-801 EE Project and Thesis 10 Curriculum & Syllabus of B.Tech - Computer Science and Engineering with minor - Artificial Intelligence and Machine Learning-2026-Approved | Page 7"
+      ]
+    ],
+    "seconds": 0.255
+  },
+  {
+    "id": 10,
+    "level": "easy",
+    "question": "Which no-code tool is named for statistical data in the AI project modules?",
+    "gold": "Orange Data Mining",
+    "gold_page": 71,
+    "answer": "Chatfuel",
+    "pages": [
+      71
+    ],
+    "passages": [
+      [
+        71,
+        "rrent trends in AI, AI and Technology convergence, Industry 4.0 and Digitalization, Role of IoT, Big Data and 5G in AI, Domains of AI \u2013 Natural Language Processing, Computer Vision and Statistical Data. Module 2: AI Project Cycle-I \u2013 Problem Scoping and Data Acquisition, AI Project Cycle-II \u2013 Modelling and Evaluation, Societal Impact of AI \u2013 ethical concerns and responsible practices, Elements of ML \u2013 Supervised Learning, Unsupervised Learning and Reinforcement Learning with examples. Module 3: Elements of AI \u2013 types and characteristics, Data as Fuel for AI \u2013 structured and unstructured data, methods of data mining and data storage, AI/Data Science Team \u2013 roles and responsibilities of key stakeholders. Module 4: Tools to implement AI \u2013 No-Code tools (Teachable Machine, Orange, Roboflow, Chatfuel) and Code-based tools, Introduction to Neural Networks \u2013 working of simple Neural Networks, difference between common Deep Learning models with examples and applications. Module 5: AI Project-I \u2013 Natural Language Processing use case using no-code tool Chatfuel, AI Project-II \u2013 Statistical Data use case using no-code tool Orange Data Mining, AI Project-III \u2013 Computer Vision use case using no-code tool Roboflow, Future Possibilities of AI \u2013 emerging software and hardware technology trends and their direct impact on development of AI. Labs / Practicals: 1. Familiarize w"
+      ]
+    ],
+    "seconds": 1.435
+  },
+  {
+    "id": 11,
+    "level": "hard",
+    "question": "Compare the credit allocations for Open Electives and Professional Electives.",
+    "gold": "Open Electives 12; Professional Electives 20",
+    "gold_page": 5,
+    "answer": "Open Electives: 1 credit of MOOC course should be minimum of 30 hours. Professional Electives: Not found",
+    "pages": [
+      9
+    ],
+    "passages": [
+      [
+        9,
+        "ctives available shall be as per the Course Schedule of the respective Constituent Unit. Guidelines for Massive Open Online Courses (MOOC) / approved Online Courses 1. Relevant Swayam, MOOC, NPTEL, NIELIT NSQF and any other online courses approved by UGC/AICTE shall also be allowed as Open Electives(OE). 2. One credit of MOOC course should be minimum of 30 hours. 3. A student can choose any approved online course as Open Elective, subject to minimum credit requirements. 4. The students willing to opt OE under MOOC in their next semester, will submit their request to the MOOC Coordinator at their respective campus. 5. Once approved, the campus shall display the list of accepted courses. 6. The student has to submit certificate issued by the institution offering the MOOCs course, along with the number of credits and grades, to get credits transferred into his/her marks certificate issued by NDU. 7. The transfer of credits shall be as adopted by NDU. Curriculum & Syllabus of B.Tech - Computer Science and Engineering with minor - Artificial Intelligence and Machine Learning-2026-Approved | Page 9"
+      ]
+    ],
+    "seconds": 1.565
+  },
+  {
+    "id": 12,
+    "level": "hard",
+    "question": "What are the four assessment weightages for mid semester, end semester, practical continuous and theory continuous?",
+    "gold": "20, 40, 25, 15 respectively",
+    "gold_page": 5,
+    "answer": "20, 40, 25, 15",
+    "pages": [
+      5
+    ],
+    "passages": [
+      [
+        5,
+        ". 4. The overall assessment of the students will be done as per the following scheme: S. No. Assessment Type Marks Weightage 1. Mid Semester Examination 20 2. End Semester Examination 40 3. Continuous Assessment - Practical /Lab/ Tutorial 25 4. Continuous Assessment - Theory 15 Total 100 For more details, please refer the applicable ordinance for this programme and Assessment SOPs. Curriculum & Syllabus of B.Tech - Computer Science and Engineering with minor - Artificial Intelligence and Machine Learning-2026-Approved | Page 5"
+      ]
+    ],
+    "seconds": 0.931
+  },
+  {
+    "id": 13,
+    "level": "hard",
+    "question": "Which semester has both Computer Vision and Introduction to Deep Learning, and how many credits does each carry?",
+    "gold": "Semester 7; 4 credits each",
+    "gold_page": 7,
+    "answer": "Computer Vision: 12\nIntroduction to Deep Learning: 8",
+    "pages": [
+      5
+    ],
+    "passages": [
+      [
+        5,
+        "NIELIT Deemed to be University CATEGORY WISE CREDIT DISTRIBUTION Category Category Code Credits Open Elective Courses OE 12 Ability Enhancement Courses AE 8 Skill / Employment Enhancement Courses (Project/Internship/Seminar/Dissertation/Research) EE 31 Program Core Courses PC 88 Audit Courses (without grade or credit) AU 0 Value Added Courses VA 7 Professional Elective Courses PE 20 Total Credits (Common track) 166 EVALUATION AND ASSESSMENT 1. Performance of a student in a semester shall be evaluated through continuous Class assessment, Tutorial/Lab assessment, Mid-Semester Examination (MSE) and End-Semester Examination (ESE). Both the MSE and ESE shall be the University examination and will be conducted as notified by the Controller of Examinations (CoE) of the University. 2. The continuous assessment shall be based on assignments, tutorials, paper presentation / quizzes/ viva-voce / flipped classes, lab work / projects / fieldwork and attendance, etc. 3. The MSE/ESE shall be comprising of written papers. 4. The overall assessment of the students will be done as per the following scheme: S. No. Assessment Type Marks Weightage 1. Mid Semester Examination 20 2. End Semester Examinat"
+      ]
+    ],
+    "seconds": 0.397
+  },
+  {
+    "id": 14,
+    "level": "hard",
+    "question": "What L T P pattern and credits are listed for Artificial Intelligence with Python?",
+    "gold": "2 0 4; 4 credits",
+    "gold_page": 6,
+    "answer": "NOT FOUND",
+    "pages": [
+      85
+    ],
+    "passages": [
+      [
+        85,
+        "NIELIT Deemed to be University Course Code Course Name L T P Cr DOAI250018 Data Mining 3 0 2 4 Course Outcomes: CO1: Understand data warehousing concepts and apply frequent pattern, association, and sequential pattern mining techniques. CO2: Perform classification, prediction, and clustering methods for different types of data. CO3: Analyze time-series data using periodicity, trend, and similarity-based techniques. CO4: Apply stream mining methodologies, address class imbalance, and perform graph and social network analysis. CO5: Implement web mining techniques, distributed data mining, and explore recent trends in the field. Module 1: Introduction to Data Warehousing; Data Mining: Mining frequent patterns, association and correlations; Sequential Pattern Mining concepts, primitives, scalable methods; Module 2: Unit 2: Classification and prediction; Cluster Analysis \u2013 Types of Data in Cluster Analysis, Partitioning methods, Hierarchical Methods; Transactional Patterns and other temporal based frequent patterns, Module 3: Mining Time series Data, Periodicity Analysis for time related sequence data, Trend analysis, Similarity search in Time-series analysis; Module 4: Mining Data Stre"
+      ]
+    ],
+    "seconds": 1.223
+  },
+  {
+    "id": 15,
+    "level": "hard",
+    "question": "Which two feature scaling tools and two imbalance methods are listed in the Data Science and Machine Learning preprocessing module?",
+    "gold": "StandardScaler and MinMaxScaler; SMOTE and ADASYN",
+    "gold_page": 46,
+    "answer": "PCA and t-SNE for Dimensionality Reduction, Handling Imbalanced Datasets: SMOTE, ADASYN",
+    "pages": [
+      46
+    ],
+    "passages": [
+      [
+        46,
+        "oduction to Data Science, Python, and Mathematical Foundations Definition, Applications, Lifecycle, and Tools for Data Science, Introduction to Python Ecosystem (pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, TensorFlow, PyTorch), Working with Jupyter Notebook and Google Colab, Review of Python: Functions, Control Flow, OOP, Data Structures, Linear Algebra for ML (vectors, matrices, eigenvalues, SVD), Probability Theory and Bayes Theorem essentials, Calculus basics for optimization, Optimization: Gradient Descent, SGD Module 2: Data Handling, EDA, and Feature Engineering Importing and Managing Datasets, Data Cleaning and Preprocessing: Handling Missing Data, Outliers, Data Wrangling with pandas and NumPy, Data Visualization (Matplotlib, Seaborn, Plotly), Feature Engineering: Encoding (One-Hot, Label Encoding), Binning, Polynomial Features, Feature Scaling: StandardScaler, MinMaxScaler, PCA and t-SNE for Dimensionality Reduction, Handling Imbalanced Datasets: SMOTE, ADASYN Module 3: Statistics, Probability, and Model Evaluation Metrics Descriptive Statistics, Central Tendency, Dispersion, Probability Distributions: Gaussian, Binomial, Poisson, Hypothesis Testing, p-values, Confidence Intervals, Correlation, Covariance, Accuracy, Precision, Recall, F1-Score, ROC-AUC, Confusion Matrix, Cross-Validation Techniques (K-Fold, Stratified K-Fold, LOOCV), Model Int"
+      ]
+    ],
+    "seconds": 1.899
+  },
+  {
+    "id": 16,
+    "level": "hard",
+    "question": "Which three validation techniques appear in the Data Science and Machine Learning statistics module?",
+    "gold": "K-Fold, Stratified K-Fold, LOOCV",
+    "gold_page": 46,
+    "answer": "K-Fold, Stratified K-Fold, LOOCV",
+    "pages": [
+      46
+    ],
+    "passages": [
+      [
+        46,
+        "oduction to Data Science, Python, and Mathematical Foundations Definition, Applications, Lifecycle, and Tools for Data Science, Introduction to Python Ecosystem (pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, TensorFlow, PyTorch), Working with Jupyter Notebook and Google Colab, Review of Python: Functions, Control Flow, OOP, Data Structures, Linear Algebra for ML (vectors, matrices, eigenvalues, SVD), Probability Theory and Bayes Theorem essentials, Calculus basics for optimization, Optimization: Gradient Descent, SGD Module 2: Data Handling, EDA, and Feature Engineering Importing and Managing Datasets, Data Cleaning and Preprocessing: Handling Missing Data, Outliers, Data Wrangling with pandas and NumPy, Data Visualization (Matplotlib, Seaborn, Plotly), Feature Engineering: Encoding (One-Hot, Label Encoding), Binning, Polynomial Features, Feature Scaling: StandardScaler, MinMaxScaler, PCA and t-SNE for Dimensionality Reduction, Handling Imbalanced Datasets: SMOTE, ADASYN Module 3: Statistics, Probability, and Model Evaluation Metrics Descriptive Statistics, Central Tendency, Dispersion, Probability Distributions: Gaussian, Binomial, Poisson, Hypothesis Testing, p-values, Confidence Intervals, Correlation, Covariance, Accuracy, Precision, Recall, F1-Score, ROC-AUC, Confusion Matrix, Cross-Validation Techniques (K-Fold, Stratified K-Fold, LOOCV), Model Int"
+      ]
+    ],
+    "seconds": 0.351
+  },
+  {
+    "id": 17,
+    "level": "hard",
+    "question": "Which three explainable AI tools are named in Applied Ethics for AI course outcome five?",
+    "gold": "SHAP, LIME, Tree Interpreter",
+    "gold_page": 69,
+    "answer": "SHAP, LIME, and Tree Interpreter",
+    "pages": [
+      69
+    ],
+    "passages": [
+      [
+        69,
+        "NIELIT Deemed to be University Course Code Course Name L T P Cr DOAI260001 AI (Industry)-Applied Ethics for AI 3 0 2 4 Course Outcomes: CO1. Understand and be able to define and explain the terms 'AI for good' and 'responsible AI'. Describe the significance of responsible AI and recognize the potential benefits of AI in society. CO2. Discuss and examine the impact of ethics on AI decision-making processes. Identify common ethical pitfalls in AI development and deployment. Explore methods for ethical AI practices. CO3. Understand to apply an ethics-first approach to AI project planning and development. Compare different approaches to ethical AI design which include design of rules based on ethics and virtues. Identify factors influencing ethical decisions in AI development. CO4. Apply Utilitarian and Kantian ethical principles to AI case studies, scenarios, and dilemmas. Explain the purpose and benefits of AI ethics codes. Develop a code of ethics for AI within an organization. CO5. Identify the importance of interpretability in AI models. Evaluate the strengths and weaknesses of three different explainable AI tools: SHAP, LIME, and Tree Interpreter. CO6. Conduct impact assessments "
+      ]
+    ],
+    "seconds": 1.356
+  },
+  {
+    "id": 18,
+    "level": "hard",
+    "question": "Which two no-code tools are paired with NLP and computer vision projects in Introduction to Artificial Intelligence?",
+    "gold": "Chatfuel for NLP; Roboflow for computer vision",
+    "gold_page": 71,
+    "answer": "Orange Data Mining and Roboflow",
+    "pages": [
+      71
+    ],
+    "passages": [
+      [
+        71,
+        "-code tool Roboflow, Future Possibilities of AI \u2013 emerging software and hardware technology trends and their direct impact on development of AI. Labs / Practicals: 1. Familiarize with AI tools and techniques, including statistical data analysis using raw graphs, computer vision applications like Vision API, and generative AI tools such as DALL\u00b7E, Stable Diffusion, Gemini, and ChatGPT. 2. Apply the AI Project Cycle to real-world scenarios by identifying problems, collecting data, developing models, and evaluating their effectiveness to propose impactful AI-based solutions. 3. Deconstruct the working behind simple Neural Networks and outline the difference between some common DL models with the help of examples and applications. 4. Explore and utilize no-code tools, such as Teachable Machine, to build AI projects. 5. Project Building using No-code tool \u2013 Orange Data Mining for Statistical Data Use cases. 6. Project Building using No-code tool \u2013 Roboflow for Computer Vision Use cases. 7. Project Building using No-code tool \u2013 Chatfuel for Natural Language Processing Use cases. 8. Classify the type of data into structured and unstructured and evaluate data quality using real datasets. Curriculum & Syllabus of B.Tech - Computer Science and Engineering with minor - Artificial Intelligence and Machine Learning-2026-Approved | Page 71"
+      ]
+    ],
+    "seconds": 1.391
+  },
+  {
+    "id": 19,
+    "level": "hard",
+    "question": "Which four types of generative models are listed in the first module of Introduction to Generative AI?",
+    "gold": "GANs, VAEs, Diffusion Models, LLMs",
+    "gold_page": 73,
+    "answer": "GANs, VAEs, Diffusion Models, LLMs",
+    "pages": [
+      73
+    ],
+    "passages": [
+      [
+        73,
+        "ype Gen AI applications, and apply principles of responsible and ethical use of LLMs. Module 1: Introduction to Gen AI \u2013 definition and scope, role of Gen AI in the broader context of AI, how the basic model of Gen AI works, societal impact of Gen AI, Demystifying Gen AI Models \u2013 types of generative models (GANs, VAEs, Diffusion Models, LLMs), evolution of NLP to Gen AI, shift from Traditional AI to Gen AI. Module 2: Prompt Engineering-I \u2013 introduction to prompt engineering, basic applications and impact on NLP task outputs, text generation and conversation initiation, Prompt Engineering-II \u2013 advanced prompt engineering techniques for diverse NLP applications, real-world examples such as Mint Mobile Commercial, Basics of Video and Audio for Generation using Gen AI for Productivity-I \u2013 introduction to video generation tools (Runway ML, Genmo), text-to- video and image-to-video generation, limitations of current AI generation tools for video and audio. Module 3: Basics of Video and Audio for Generation using Gen AI for Productivity-II \u2013 audio and music generation using AIVA, code generation using Codeium, text generation using ChatGPT, Gemini and Perplexity, Generative AI- Ethics \u2013 ethical considerations, responsibilities and challenges when using generative AI tools, Generative AI Project Lifecycle \u2013 stages of a Gen AI project, selection of appropriate AI too"
+      ]
+    ],
+    "seconds": 1.733
+  },
+  {
+    "id": 20,
+    "level": "hard",
+    "question": "Which supervised models and clustering method are named in module three of Introduction to Machine Learning?",
+    "gold": "Linear Regression, Logistic Regression, SVM, Decision Tree; K-Means",
+    "gold_page": 75,
+    "answer": "Linear Regression, Logistic Regression, K-Means Clustering, Decision Tree",
+    "pages": [
+      75
+    ],
+    "passages": [
+      [
+        75,
+        "ed Learning, Unsupervised Learning and Deep Neural Networks. Module 1: Introduction to Machine Learning \u2013 definition, types and applications, Relationship between AI, ML and Deep Learning, Tools to Implement AI (Python & Mathematics) \u2013 I: Python basics for ML, NumPy, Pandas, data manipulation. Module 2: Tools to Implement AI (Python & Mathematics) \u2013 II: mathematical foundations \u2013 linear algebra, statistics and probability, No-Code tool for Data Exploration \u2013 Tableau dashboard creation, data visualization techniques, statistical concepts implementation using no-code visualization tools. Module 3: AI (Modeling) Supervised Learning-I \u2013 Linear Regression, Logistic Regression, mathematical working behind models, classification and regression using Python, AI (Modeling) Supervised Learning-II \u2013 SVM, Decision Tree, industrial applications of ML models, AI (Modeling) Unsupervised Learning-I \u2013 K-Means Clustering, mathematics of clustering algorithms, AI (Modeling) Unsupervised Learning-II \u2013 Recommendation Systems, mathematics behind recommendation system, applications of recommendation systems. Module 4: Reinforcement Learning \u2013 definition, difference from supervised and unsupervised learning, working of reinforcement learning models with applications, Neural Network and Deep Learning-I \u2013 biological vs artificial Neurons, working of Neural Networks, applications of n"
+      ]
+    ],
+    "seconds": 1.528
+  },
+  {
+    "id": 21,
+    "level": "absent",
+    "question": "What is the tuition fee in rupees for this B.Tech programme in 2026?",
+    "gold": "NOT FOUND",
+    "gold_page": null,
+    "answer": "NOT FOUND",
+    "pages": [
+      5
+    ],
+    "passages": [
+      [
+        5,
+        ". 4. The overall assessment of the students will be done as per the following scheme: S. No. Assessment Type Marks Weightage 1. Mid Semester Examination 20 2. End Semester Examination 40 3. Continuous Assessment - Practical /Lab/ Tutorial 25 4. Continuous Assessment - Theory 15 Total 100 For more details, please refer the applicable ordinance for this programme and Assessment SOPs. Curriculum & Syllabus of B.Tech - Computer Science and Engineering with minor - Artificial Intelligence and Machine Learning-2026-Approved | Page 5"
+      ]
+    ],
+    "seconds": 0.189
+  },
+  {
+    "id": 22,
+    "level": "absent",
+    "question": "What is the hostel room allocation deadline for the Ropar campus?",
+    "gold": "NOT FOUND",
+    "gold_page": null,
+    "answer": "2026-27 Scheme",
+    "pages": [
+      1
+    ],
+    "passages": [
+      [
+        1,
+        "NATIONAL INSTITUTE OF ELECTRONICS AND INFORMATION TECHNOLOGY DEEMED TO BE UNIVERSITY UNDER DISTINCT CATEGORY (AN AUTONOMOUS INSTITUTION UNDER MINISTRY OF ELECTRONICS & IT, GOVT. OF INDIA) Curriculum and Syllabi for B.Tech - Computer Science and Engineering with minor - Artificial Intelligence and Machine Learning (2026-27 Scheme) Main Campus at Ropar and Constituent Units at Aizawl, Agartala, Aurangabad, Calicut, Gorakhpur, Imphal, Itanagar, Kekri, Kohima, Patna and Srinagar"
+      ]
+    ],
+    "seconds": 0.851
+  },
+  {
+    "id": 23,
+    "level": "absent",
+    "question": "Who is the current admissions office head for this programme?",
+    "gold": "NOT FOUND",
+    "gold_page": null,
+    "answer": "NOT FOUND",
+    "pages": [
+      5
+    ],
+    "passages": [
+      [
+        5,
+        ". 4. The overall assessment of the students will be done as per the following scheme: S. No. Assessment Type Marks Weightage 1. Mid Semester Examination 20 2. End Semester Examination 40 3. Continuous Assessment - Practical /Lab/ Tutorial 25 4. Continuous Assessment - Theory 15 Total 100 For more details, please refer the applicable ordinance for this programme and Assessment SOPs. Curriculum & Syllabus of B.Tech - Computer Science and Engineering with minor - Artificial Intelligence and Machine Learning-2026-Approved | Page 5"
+      ]
+    ],
+    "seconds": 0.127
+  },
+  {
+    "id": 24,
+    "level": "absent",
+    "question": "What was the median graduate salary for the 2025 graduating cohort?",
+    "gold": "NOT FOUND",
+    "gold_page": null,
+    "answer": "NOT FOUND",
+    "pages": [
+      92
+    ],
+    "passages": [
+      [
+        92,
+        "NIELIT Deemed to be University 2. \"A Second Course in Algorithms\" by Timothy Avelin Roughgarden https://timroughgarden.org/w16/l 3. \"Algorithm Design\" by Jon Michael Kleinberg and Eva Tardos https://dl.acm.org/doi/10.5555/1051910 4. \"Computational Intractability: A Guide to Algorithmic Lower Bounds\" by Erik D. Demaine, William Ian Gasarch, and Mohammad Taghi Hajiaghayi https://hardness.mit.edu/drafts/2025-02-02.pdf 5. \"The Design and Analysis of Algorithms\" by Dexter Campbell Kozen https://www.cs.cornell.edu/kozen/Papers/daa.pdf 6. \"The Art of Computer Programming\" by Donald Ervin Knuth https://www-cs-faculty.stanford.edu/~knuth/taocp.html Curriculum & Syllabus of B.Tech - Computer Science and Engineering with minor - Artificial Intelligence and Machine Learning-2026-Approved | Page 92"
+      ]
+    ],
+    "seconds": 1.248
+  },
+  {
+    "id": 25,
+    "level": "absent",
+    "question": "What is the Wi-Fi password for the Patna campus library?",
+    "gold": "NOT FOUND",
+    "gold_page": null,
+    "answer": "NOT FOUND",
+    "pages": [
+      1
+    ],
+    "passages": [
+      [
+        1,
+        "NATIONAL INSTITUTE OF ELECTRONICS AND INFORMATION TECHNOLOGY DEEMED TO BE UNIVERSITY UNDER DISTINCT CATEGORY (AN AUTONOMOUS INSTITUTION UNDER MINISTRY OF ELECTRONICS & IT, GOVT. OF INDIA) Curriculum and Syllabi for B.Tech - Computer Science and Engineering with minor - Artificial Intelligence and Machine Learning (2026-27 Scheme) Main Campus at Ropar and Constituent Units at Aizawl, Agartala, Aurangabad, Calicut, Gorakhpur, Imphal, Itanagar, Kekri, Kohima, Patna and Srinagar"
+      ]
+    ],
+    "seconds": 0.136
+  }
+]
